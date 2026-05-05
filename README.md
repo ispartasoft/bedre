@@ -1,0 +1,2 @@
+# bedre
+bilgi deneyimi
